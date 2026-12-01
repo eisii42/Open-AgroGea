@@ -22,6 +22,29 @@ updates:
       - dependency-name: "@types/node"
         update-types:
           - version-update:semver-major
+      # Held back until the repo moves to maplibre-gl 6: from these versions
+      # on, the packages declare `maplibre-gl >=6` as a peer dependency.
+      - dependency-name: "@geoman-io/maplibre-geoman-free"
+        versions:
+          - ">=0.9.0"
+      - dependency-name: "@maplibre/maplibre-gl-directions"
+        versions:
+          - ">=0.10.0"
+      - dependency-name: "maplibre-gl-geo-editor"
+        versions:
+          - ">=0.11.0"
+      # Held back until maplibre-gl-raster stops pinning deck.gl-raster 0.7.0:
+      # a newer copy would duplicate the raster stack, and 0.10 drops the
+      # `texture` export used by the vendored plugins.
+      - dependency-name: "@developmentseed/deck.gl-geotiff"
+        versions:
+          - ">=0.8.0"
+      - dependency-name: "@developmentseed/deck.gl-raster"
+        versions:
+          - ">=0.8.0"
+      - dependency-name: "@developmentseed/morecantile"
+        versions:
+          - ">=0.8.0"
     groups:
       tauri:
         patterns:

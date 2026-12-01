@@ -57,7 +57,12 @@ export function getRoutingConfig(): RoutingConfig {
 }
 
 function stripTrailingSlash(value: string | undefined): string | undefined {
-  return value ? value.replace(/\/+$/, "") : value;
+  if (!value) return value;
+  // Linear scan instead of /\/+$/: that regex backtracks quadratically on
+  // inputs with long runs of slashes that are not at the end.
+  let end = value.length;
+  while (end > 0 && value.charCodeAt(end - 1) === 47) end -= 1;
+  return value.slice(0, end);
 }
 
 /**
