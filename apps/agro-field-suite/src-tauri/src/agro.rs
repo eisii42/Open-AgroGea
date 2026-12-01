@@ -92,8 +92,9 @@ fn derive_key(pin: &str, salt: &[u8]) -> Result<Key<Aes256Gcm>, String> {
 }
 
 fn seal(plaintext: &str, pin: &str) -> Result<Vault, String> {
-    let mut salt = [0u8; 16];
-    OsRng.fill_bytes(&mut salt);
+    // Salt a 128 bit preso direttamente dal CSPRNG di sistema, senza passare da
+    // un buffer azzerato: nessun valore costante raggiunge la derivazione.
+    let salt: [u8; 16] = std::array::from_fn(|_| OsRng.next_u32() as u8);
     let key = derive_key(pin, &salt)?;
     let cipher = Aes256Gcm::new(&key);
     let nonce = Aes256Gcm::generate_nonce(&mut OsRng);
