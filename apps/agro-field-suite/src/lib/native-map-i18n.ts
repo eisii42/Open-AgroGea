@@ -60,6 +60,26 @@ export const NATIVE_STRING_KEYS: Record<string, string> = {
   Start: "start",
   Finish: "finish",
   "Clear All": "clearAll",
+  // maplibre-gl-components 0.32: cerchio, segmento esatto, clic destro
+  "Measure distances, areas, and circles": "measureTooltipCircles",
+  Circle: "circle",
+  "Exact segment": "exactSegment",
+  "Exact segment length": "exactSegmentLength",
+  Length: "length",
+  "Exact segment bearing": "exactSegmentBearing",
+  "Bearing °": "bearingDegrees",
+  "Add exact segment": "addExactSegment",
+  Add: "add",
+  "Click the map to add points. Double-click or right-click to finish.":
+    "measureHintIdleRightClick",
+  "Click to add points. Double-click, right-click, or Enter to finish.":
+    "measureHintDistanceRightClick",
+  "Click to add vertices. Double-click, right-click, or Enter to close the polygon.":
+    "measureHintAreaRightClick",
+  "Click a center, then click the edge. Drag either point to refine it.":
+    "measureHintCircle",
+  "Place a starting point before adding an exact segment.":
+    "measureHintExactSegment",
 
   // -- Controlli MapLibre di serie (zoom, bussola, schermo intero, GPS, rilievo) --
   "Zoom in": "zoomIn",
@@ -109,6 +129,26 @@ export const NATIVE_STRING_KEYS: Record<string, string> = {
   Reset: "reset",
   Cancel: "cancel",
   Close: "close",
+  // maplibre-gl-layer-control 0.19: gruppi, categorie, configurazioni salvate
+  "Drag to resize panel": "dragToResizePanel",
+  "Layer group": "layerGroup",
+  Expand: "expand",
+  "Expand group": "expandGroup",
+  Collapse: "collapse",
+  "Collapse group": "collapseGroup",
+  Show: "show",
+  Hide: "hide",
+  "Show categories": "showCategories",
+  "Hide categories": "hideCategories",
+  Other: "other",
+  "Saved configurations": "savedConfigurations",
+  "No saved configurations": "noSavedConfigurations",
+  Apply: "apply",
+  "Apply the selected configuration": "applyConfiguration",
+  Save: "save",
+  "Save the current visibility as a configuration": "saveConfiguration",
+  Delete: "delete",
+  "Delete the selected configuration": "deleteConfiguration",
 
   // -- Editor di stile del gestore livelli --
   Fill: "fill",
@@ -132,6 +172,18 @@ export const NATIVE_STRING_KEYS: Record<string, string> = {
   "Hue Rotate": "hueRotate",
   "Brightness Min": "brightnessMin",
   "Brightness Max": "brightnessMax",
+  // maplibre-gl-layer-control 0.19: motivi di riempimento
+  "Reset Style": "resetStyle",
+  "Fill pattern": "fillPattern",
+  "Fill Pattern": "fillPatternTitle",
+  "None (solid fill)": "solidFill",
+  "Current: None (solid fill)": "currentSolidFill",
+  "Current: Multiple patterns": "currentMultiplePatterns",
+  "No images loaded in the map style.": "noStyleImages",
+  "Line color has no effect while a line pattern is set.":
+    "lineColorIgnoredWithPattern",
+  "Outline color has no effect while a fill pattern is set.":
+    "outlineColorIgnoredWithPattern",
 };
 
 /** "Opacity: 75%" e simili: la percentuale è dato, l'etichetta no. */
