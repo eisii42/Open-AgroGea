@@ -13,8 +13,8 @@
     "@geolibre/map": "*",
     "@geolibre/plugins": "*",
     "@geolibre/ui": "*",
-    "@tanstack/react-virtual": "^3.14.28",
-    "lucide-react": "^1.81.0",
+    "@tanstack/react-virtual": "^3.14.32",
+    "lucide-react": "^1.87.0",
     "react": "^19.3.1"
   },
   "devDependencies": {
