@@ -10,12 +10,12 @@
   },
   "dependencies": {
     "@geolibre/core": "*",
-    "@maplibre/geojson-vt": "^6.1.0",
+    "@maplibre/geojson-vt": "^7.0.1",
     "@maplibre/vt-pbf": "^4.3.0",
     "@turf/bbox": "^7.3.5",
     "@turf/helpers": "^7.3.5",
     "maplibre-gl": "^5.24.1",
-    "maplibre-gl-layer-control": "^0.19.1",
+    "maplibre-gl-layer-control": "^0.20.0",
     "pmtiles": "^4.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
