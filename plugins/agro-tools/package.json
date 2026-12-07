@@ -9,7 +9,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@turf/boolean-point-in-polygon": "^7.4.0"
+    "@turf/boolean-point-in-polygon": "^7.5.1"
   },
   "peerDependencies": {
     "@geolibre/plugins": "*"
