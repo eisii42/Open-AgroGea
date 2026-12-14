@@ -11,8 +11,8 @@
   "dependencies": {
     "@agrogea/parcel": "*",
     "@electric-sql/pglite": "^0.2.17",
-    "@turf/area": "^7.4.0",
-    "@turf/bbox": "^7.4.0",
+    "@turf/area": "^7.5.1",
+    "@turf/bbox": "^7.5.1",
     "proj4": "^2.23.0",
     "uuid": "^14.0.3",
     "zustand": "^5.1.0"
